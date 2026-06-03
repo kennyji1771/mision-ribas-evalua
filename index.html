@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Mapa Mental - Misión Ribas</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Segoe UI',Roboto,sans-serif;background:#f0f4fa;padding:20px;}
+.app{max-width:1300px;margin:auto;background:white;border-radius:28px;box-shadow:0 10px 25px rgba(0,0,0,0.1);overflow:hidden;}
+.toolbar{background:#1e2f4f;padding:12px 20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;}
+.toolbar button{background:#ffcd3c;border:none;padding:6px 14px;border-radius:30px;font-weight:bold;cursor:pointer;}
+.mapa{padding:20px;max-height:600px;overflow-y:auto;background:white;}
+.card{background:white;border-left:5px solid;border-radius:20px;padding:10px 16px;margin-bottom:12px;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,0.1);}
+.card:hover{background:#f5f7fb;transform:translateX(3px);}
+.level-0{border-left-color:#e67e22;background:#fff6ea;}
+.level-1{border-left-color:#3b82f6;}
+.level-2{border-left-color:#10b981;}
+.level-3{border-left-color:#8b5cf6;}
+.title{font-weight:600;display:flex;justify-content:space-between;}
+.children{margin-left:25px;padding-left:15px;border-left:2px dashed #bbb;margin-top:8px;}
+.collapsed{display:none;}
+.icon{font-size:1.1rem;opacity:0.6;margin-left:10px;}
+footer{background:#eef2f8;text-align:center;padding:10px;font-size:12px;}
+</style>
+</head>
+<body>
+<div class="app">
+    <div class="toolbar">
+        <div style="color:white;font-weight:bold;">🧠 Mapa Mental - Misión Ribas</div>
+        <div>
+            <button id="expandirTodo">🔽 Expandir todo</button>
+            <button id="colapsarTodo">🔼 Colapsar todo</button>
+        </div>
+    </div>
+    <div class="mapa" id="mapa"></div>
+    <footer>Haz clic en las tarjetas para expandir/colapsar | Inicia todo colapsado</footer>
+</div>
+<script>
+    const textoOriginal = "# MISION RIBAS - LA EVALUACIÓN EDUCATIVA\n\n## Concepto de evaluación en la Misión Ribas\n- Proceso integral, continuo y humanista.\n- Propósito: valorar el desarrollo completo del participante (\"vencedor\") en las dimensiones: ser, hacer, convivir y conocer.\n- Reconoce los diferentes ritmos y desarrollos de cada persona.\n- Está en congruencia con el enfoque filosófico de la Constitución de la República Bolivariana de Venezuela.\n- Valora competencias, valores, participación y aplicación práctica en la vida diaria y la comunidad.\n\n## Características de la evaluación\n- Continua\n- Integral\n- Cooperativa\n\n## Fases de la evaluación\n\n### 1. Evaluación Exploratoria\n- **Cuándo:** Antes de comenzar a trabajar un contenido.\n- **Objetivo:** Detectar conocimientos previos, habilidades, fortalezas y debilidades.\n- **Utilidad:** Permite al facilitador adaptar su planificación a las necesidades reales del grupo.\n\n### 2. Evaluación Formativa\n- **Propósito:** Guiar y mejorar el proceso para el vencedor y el facilitador.\n- **Función:** Monitoreo constante para detectar dificultades a tiempo, ofrecer retroalimentación constructiva y ajustar estrategias de enseñanza.\n\n### 3. Evaluación Sumativa\n- **Propósito:** Certificar los resultados finales del aprendizaje.\n- **Se utiliza para:** Emitir un juicio de valor sobre el logro de objetivos y asignar una calificación que resuma el desempeño global.\n- **Cuándo:** Al final de un período (tema, trimestre, año escolar).\n\n## Instrumentos de evaluación\n- Registro Descriptivo (individual por cada vencedor)\n- Observación\n- Entrevistas\n- Exposiciones\n- Fichas\n- Infografías\n- Cuadros comparativos\n- Esquemas\n- Debates\n- Lluvias de ideas\n- Portafolio\n- Bitácora\n- Análisis de trabajos independientes\n- Mapas mentales, conceptuales y de araña\n\n## Estrategias metodológicas de evaluación\n\n## Dimensiones evaluadas (cualitativas)\n\n### Ser\n- **Evalúa:** Aspectos internos, desarrollo ético y personal, valores, actitudes.\n- **Se evalúa a través de:** Honestidad, responsabilidad, respeto, compromiso, autocrítica.\n\n### Hacer\n- **Evalúa:** Aplicación práctica del conocimiento, habilidades, destrezas, procedimientos.\n- **Se evalúa a través de:** Proyectos, trabajos de campo, experimentos, maquetas, demostraciones prácticas.\n\n### Convivir\n- **Evalúa:** Habilidades sociales, participación, solidaridad, trabajo en equipo, respeto, resolución pacífica de conflictos.\n- **Se evalúa a través de:** Trabajo colaborativo, debates, escucha activa, respeto a normas, contribución a un ambiente positivo.\n\n### Conocer (cuantitativa)\n- **Escala:** 01 al 20.\n- **Nota mínima aprobatoria:** Ribas Integral = 13 puntos; Ribas Técnica = 15 puntos.\n\n## Resumen de actuación del vencedor (formulario)\n- NOMBRE Y APELLIDO\n- NACIONALIDAD\n- C.I.\n- EDAD\n- FECHA DE NAC.\n- ENTIDAD FEDERAL\n- PLANTEL\n- PARROQUIA\n- COHORTE\n- NIVEL\n- FECHA DE INGRESO\n\n## Descripción cualitativa del proceso por dimensiones\n- SER:\n- HACER:\n- CONVIVIR:\n\n## Resumen de actuación por mes (tabla)\n- RIBAS INTEGRAL (áreas y cortes 1º,2º,3º,4º mes)\n- RIBAS TÉCNICA (áreas y cortes)\n\n## Notas de interés para facilitadores\n- Entregar resumen de actuación + planificación semanal (4 hojas) los primeros 5 días de cada mes, en carpeta de manila.\n- Las dimensiones Ser, Hacer y Convivir se evalúan cualitativamente (sin nota).\n- El Conocer se evalúa cuantitativamente (01-20).\n- El facilitador pasa corte de notas mensual junto con planificaciones; deben ser firmadas por los vencedores.\n- Si no se entrega, no se toman en cuenta los avances.\n\n## Documentación a revisar y entregar al finalizar el proceso académico\n- a. Entregar expedientes a estructura parroquial para revisión del Académico Parroquial (levantará acta).\n- b. El académico contacta al CDCE para segunda revisión (levantan acta).\n- c. En el último semestre, los expedientes se remiten a la Coordinación Estadal.\n\n## Cita de Paulo Freire\n- “Enseñar no es transmitir conocimientos, sino crear las posibilidades de su construcción, quien enseña, aprende al enseñar y quien aprende, enseña a aprender.”\n\n# GRACIAS POR SU ATENCIÓN";
+    function parsear(texto){
+        const lineas=texto.split(/\r?\n/);
+        const nodos=[]; let pila=[]; let id=1;
+        for(let linea of lineas){
+            linea=linea.trim(); if(!linea)continue;
+            let nivel=-1, etiqueta=linea;
+            if(linea.startsWith("# ")){nivel=0; etiqueta=linea.slice(2).trim();}
+            else if(linea.startsWith("## ")){nivel=1; etiqueta=linea.slice(3).trim();}
+            else if(linea.startsWith("### ")){nivel=2; etiqueta=linea.slice(4).trim();}
+            else if(linea.startsWith("#### ")){nivel=3; etiqueta=linea.slice(5).trim();}
+            else if(linea.startsWith("##### ")){nivel=4; etiqueta=linea.slice(6).trim();}
+            else if(linea.startsWith("- ")||linea.startsWith("* ")){nivel=pila.length?pila[pila.length-1].nivel+1:1; etiqueta=linea.slice(2).trim();}
+            else{nivel=pila.length?pila[pila.length-1].nivel+1:1; etiqueta=linea;}
+            while(pila.length&&pila[pila.length-1].nivel>=nivel) pila.pop();
+            const padreId=pila.length?pila[pila.length-1].id:null;
+            const nuevoId=id++;
+            nodos.push({id:nuevoId, etiqueta, nivel, padreId});
+            pila.push({id:nuevoId, nivel});
+        }
+        const hijosMap=new Map(); nodos.forEach(n=>hijosMap.set(n.id,[]));
+        nodos.forEach(n=>{if(n.padreId) hijosMap.get(n.padreId).push(n.id);});
+        const raices=nodos.filter(n=>n.padreId===null);
+        return {nodos, hijosMap, raices};
+    }
+    function renderizar(raices, nodosMap, hijosMap){
+        const contenedor=document.getElementById('mapa');
+        if(!raices.length){contenedor.innerHTML='<div style="padding:20px;">No se encontró jerarquía</div>'; return;}
+        const build=(idNodo)=>{
+            const nodo=nodosMap.get(idNodo); if(!nodo) return null;
+            const hijos=hijosMap.get(idNodo)||[];
+            const card=document.createElement('div');
+            card.className='card level-'+Math.min(nodo.nivel,7);
+            const tituloDiv=document.createElement('div');
+            tituloDiv.className='title';
+            const span=document.createElement('span');
+            span.textContent=nodo.etiqueta;
+            tituloDiv.appendChild(span);
+            let icono=null;
+            if(hijos.length){
+                icono=document.createElement('span');
+                icono.className='icon';
+                icono.textContent='▶';
+                tituloDiv.appendChild(icono);
+            }
+            card.appendChild(tituloDiv);
+            let childDiv=null;
+            if(hijos.length){
+                childDiv=document.createElement('div');
+                childDiv.className='children collapsed';
+                for(let h of hijos){
+                    const sub=build(h);
+                    if(sub) childDiv.appendChild(sub);
+                }
+                card.appendChild(childDiv);
+                card.addEventListener('click',(e)=>{
+                    e.stopPropagation();
+                    if(childDiv.classList.contains('collapsed')){
+                        childDiv.classList.remove('collapsed');
+                        if(icono) icono.textContent='▼';
+                    }else{
+                        childDiv.classList.add('collapsed');
+                        if(icono) icono.textContent='▶';
+                    }
+                });
+            }
+            return card;
+        };
+        const rootDiv=document.createElement('div');
+        for(let r of raices){
+            const rc=build(r.id);
+            if(rc) rootDiv.appendChild(rc);
+        }
+        contenedor.innerHTML=''; contenedor.appendChild(rootDiv);
+    }
+    const {nodos, hijosMap, raices}=parsear(textoOriginal);
+    const nodosMap=new Map(); nodos.forEach(n=>nodosMap.set(n.id,n));
+    renderizar(raices, nodosMap, hijosMap);
+    document.getElementById('expandirTodo').addEventListener('click',()=>{
+        document.querySelectorAll('.children').forEach(c=>c.classList.remove('collapsed'));
+        document.querySelectorAll('.icon').forEach(i=>i.textContent='▼');
+    });
+    document.getElementById('colapsarTodo').addEventListener('click',()=>{
+        document.querySelectorAll('.children').forEach(c=>c.classList.add('collapsed'));
+        document.querySelectorAll('.icon').forEach(i=>i.textContent='▶');
+    });
+</script>
+</body>
+</html>
